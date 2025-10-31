@@ -1,0 +1,10 @@
+<form action="{%url 'r'%}" method="POST">
+    {% csrf_token %}
+    {% for question in questions %}
+        <a>{{question.question}}</a> <br>
+        {% for answer in question.answers%}
+            <input name={{question.question_number}} type="radio" value="{{forloop.counter0}}"> {{answer}} <br>
+        {% endfor %}
+    {% endfor %}
+    <button type="submit">Enviar respuestas</button>
+</form>

@@ -1,0 +1,7 @@
+<h1>Mi primera pagina en blanco</h1>
+<form method="POST" action="{%url 'hola'%}" enctype="multipart/form-data">
+    {% csrf_token %}
+    <input name = "user_file" type="file" accept=".pdf" required>
+    <textarea name = "user_prompt" required></textarea>
+    <button type="submit">Enviar</button>
+</form>
